@@ -1,0 +1,23 @@
+/* src/styles/LandingPage.css */
+.landing-background {
+  background-image: url("https://img.freepik.com/free-photo/houseplants-with-blank-white-wooden-wall_53876-128851.jpg?semt=ais_hybrid&w=740&q=80");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.get-started {
+  margin-top: 1.5rem;
+  padding: 10px 20px;
+  background-color: #3fa34d;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 18px;
+  border-radius: 8px;
+}
