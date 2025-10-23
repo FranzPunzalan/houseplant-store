@@ -24,6 +24,7 @@ const ProductListing = () => {
 
   const categories = [...new Set(sampleProducts.map(p => p.category))];
 
+  
   return (
     <div className="product-page">
       {categories.map(cat => (
